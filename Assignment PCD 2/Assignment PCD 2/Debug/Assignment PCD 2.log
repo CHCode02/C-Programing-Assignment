@@ -1,0 +1,18 @@
+﻿  VenueInformation.c
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(75,34): warning C4047: '==': 'char [8]' differs in levels of indirection from 'int'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(80,31): warning C4047: 'function': 'const char *' differs in levels of indirection from 'char (*)[9]'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(80,22): warning C4024: 'strcmp': different types for formal and actual parameter 1
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(80,51): warning C4047: 'function': 'const char *' differs in levels of indirection from 'char (*)[8]'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(80,33): warning C4024: 'strcmp': different types for formal and actual parameter 2
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(440,65): warning C4047: 'function': 'const char *' differs in levels of indirection from 'char'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(440,51): warning C4024: 'strcmp': different types for formal and actual parameter 2
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(565,26): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(583,67): warning C4047: 'function': 'const char *' differs in levels of indirection from 'char'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(583,50): warning C4024: 'strcpy': different types for formal and actual parameter 2
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(585,26): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(604,26): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(626,26): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(648,26): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(678,27): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+C:\Users\Windows 10\source\repos\Assignment PCD 2\Assignment PCD 2\VenueInformation.c(700,27): warning C4477: 'fprintf' : format string '%c' requires an argument of type 'int', but variadic argument 6 has type 'char *'
+  Assignment PCD 2.vcxproj -> C:\Users\Windows 10\source\repos\Assignment PCD 2\Debug\Assignment PCD 2.exe

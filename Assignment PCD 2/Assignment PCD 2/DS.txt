@@ -1,0 +1,6 @@
+1. average time of delivery
+2. reviews on the app
+3.  most common food item bought
+4. Are the clients happy with the quality and amount of food
+5. zone has most clients? 
+6. Is there a need to refresh the measure of eateries food can be purchased from or the food choices from cafés?
